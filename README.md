@@ -11,13 +11,13 @@ A 3D rocket launch simulation built with Python, Pygame, and OpenGL. Experience 
 ## 📸 Screenshots
 
 ### Rocket Launch
-![Rocket Launch](screenshots/rocket_launch.png)
+![Rocket Launch](screenshots/Screenshot%202026-01-11%20191500.png)
 
 ### Space Capsule Navigation
-![Space Capsule](screenshots/space_capsule.png)
+![Space Capsule](screenshots/Screenshot%202026-01-11%20191620.png)
 
 ### Asteroid Field Gameplay
-![Asteroid Field](screenshots/asteroid_field.png)
+![Asteroid Field](screenshots/Screenshot%202026-01-11%20191740.png)
 
 ---
 
