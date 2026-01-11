@@ -27,7 +27,6 @@ A 3D rocket launch simulation built with Python, Pygame, and OpenGL. Experience 
 - **Capsule Control** - Fly through space with full control after separation
 - **Asteroid Field** - Navigate through dangerous asteroid obstacles
 - **Dynamic Environment** - Transition from ground to space with atmospheric effects
-- **Earth View** - Stunning view of Earth from orbit
 - **Health System** - Survive asteroid collisions
 - **Proximity Warning** - Visual alerts when asteroids are nearby
 
